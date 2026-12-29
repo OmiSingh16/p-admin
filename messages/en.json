@@ -1,0 +1,327 @@
+{
+  "common": {
+    "appName": "Pharmacy Admin",
+    "loading": "Loading…",
+    "saving": "Saving…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "retry": "Retry",
+    "search": "Search",
+    "clearFilters": "Clear filters",
+    "language": "Language",
+    "english": "English",
+    "hindi": "हिंदी",
+    "signOut": "Sign out",
+    "settings": "Settings",
+    "viewWebsite": "View website"
+  },
+  "nav": {
+    "overview": "Overview",
+    "profile": "Pharmacy Profile",
+    "licences": "Licence Management",
+    "pharmacist": "Pharmacist",
+    "inventory": "Inventory",
+    "stockUpdates": "Stock Updates",
+    "publicWebsite": "Public Website",
+    "qrCode": "QR Code",
+    "settings": "Settings",
+    "logout": "Logout",
+    "more": "More"
+  },
+  "auth": {
+    "signInTitle": "Sign In",
+    "signInSubtitle": "",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "forgotPassword": "Forgot password?",
+    "signingIn": "Signing in…",
+    "invalidCredentials": "Email or password is incorrect.",
+    "forgotTitle": "Reset your password",
+    "forgotSubtitle": "",
+    "sendResetLink": "Send reset link",
+    "resetSent": "If this account exists, a reset link has been sent.",
+    "backToSignIn": "Back to sign in",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "updatePassword": "Update password",
+    "passwordMin": "Password must be at least 10 characters.",
+    "passwordMismatch": "Passwords do not match.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "resetTitle": "Set a new password"
+  },
+  "overview": {
+    "title": "Overview",
+    "subtitle": "Let's check your pharmacy today",
+    "totalMedicines": "Total medicines",
+    "available": "Available",
+    "lowStock": "Low stock",
+    "outOfStock": "Out of stock",
+    "licenceStatus": "Licence status",
+    "lastStockUpdate": "Last stock update",
+    "medicineCategories": "Medicine categories",
+    "needsAttention": "Needs attention",
+    "stockHealth": "Stock health",
+    "manageLicences": "Manage licences",
+    "updateStock": "Update stock"
+  },
+  "publish": {
+    "unpublishedChanges": "You have {count} changes not yet on your website.",
+    "reviewAndPublish": "Review & publish",
+    "later": "Later",
+    "publish": "Publish",
+    "published": "Published"
+  },
+  "status": {
+    "inStock": "In stock",
+    "lowStock": "Low stock",
+    "outOfStock": "Out of stock",
+    "available": "Available",
+    "limited": "Limited stock",
+    "notAvailable": "Not available",
+    "expired": "Expired",
+    "expiringSoon": "Expiring soon",
+    "valid": "Valid",
+    "dueSoon": "Due soon",
+    "hidden": "Hidden",
+    "unpublished": "Unpublished",
+    "published": "Published"
+  },
+  "validation": {
+    "required": "This field is required",
+    "emailInvalid": "Enter a valid email address",
+    "phoneInvalid": "Enter a 10-digit phone number",
+    "pincodeInvalid": "Enter a 6-digit PIN code"
+  },
+  "errors": {
+    "saveFailed": "Couldn't save. Try again.",
+    "loadFailed": "Couldn't load. Try again.",
+    "offline": "No internet connection. Changes are not saved."
+  },
+  "inventory": {
+    "title": "Inventory",
+    "searchPlaceholder": "Search medicines…",
+    "addMedicine": "Add medicine",
+    "editMedicine": "Edit medicine",
+    "loadFailed": "Couldn't load medicines. Try again.",
+    "saveFailed": "Couldn't save. Try again.",
+    "retry": "Retry",
+    "chips": {
+      "all": "All",
+      "inStock": "In stock",
+      "lowStock": "Low",
+      "outOfStock": "Out of stock"
+    },
+    "columns": {
+      "medicine": "Medicine",
+      "category": "Category",
+      "quantity": "Quantity",
+      "mrp": "MRP",
+      "expiry": "Expiry",
+      "status": "Status",
+      "website": "Website",
+      "actions": "Actions"
+    },
+    "status": {
+      "inStock": "In stock",
+      "lowStock": "Low stock",
+      "outOfStock": "Out of stock"
+    },
+    "fields": {
+      "brandName": "Brand name",
+      "genericName": "Generic name",
+      "strength": "Strength",
+      "form": "Form",
+      "unit": "Unit",
+      "manufacturer": "Manufacturer",
+      "reorderLevel": "Reorder level",
+      "mrp": "MRP",
+      "showOnWebsite": "Show on website",
+      "showMrp": "Show MRP"
+    },
+    "batches": {
+      "title": "Batches",
+      "add": "Add batch",
+      "batchNo": "Batch no.",
+      "expiry": "Expiry",
+      "quantity": "Quantity"
+    },
+    "empty": {
+      "title": "No medicines yet",
+      "subtitle": "Add your first medicine to get started."
+    },
+    "deleteConfirm": "Delete {name}? Its batches and stock will be removed. This cannot be undone."
+  },
+  "stockUpdates": {
+  "tabs": { "update": "Update stock",  "bulk": "Bulk update", "history": "History" },
+  "bulkEmpty": "Search a medicine above to add it to the bulk update list.",
+  "searchPlaceholder": "Search medicines to update…",
+  "empty": "Search a medicine above to start updating stock.",
+  "saved": "Stock updated",
+  "itemsChanged": "{count} items changed",
+  "saveChanges": "Save changes",
+  "current": "Current",
+  "modes": { "add": "Add", "remove": "Remove", "set": "Set" },
+  "reasons": {
+    "purchase": "Purchase",
+    "sale": "Sale",
+    "expired": "Expired removed",
+    "correction": "Correction",
+    "other": "Other"
+  },
+  "history": {
+    "empty": "No stock changes yet.",
+    "columns": { "date": "Date", "medicine": "Medicine", "old": "Old", "new": "New", "reason": "Reason" }
+  },
+  "noMatch": "No medicines match your search.",
+"uncategorized": "Uncategorized",
+"notEnough": "Not enough stock in this batch.",
+"saveFailed": "Couldn't save. Try again.",
+"cancel": "Cancel",
+"save": "Save",
+"saving": "Saving…"
+},
+"profile": {
+  "cards": {
+    "logo": "Store logo",
+    "identity": "Identity",
+    "contact": "Contact",
+    "address": "Address"
+  },
+  "fields": {
+    "nameEn": "Pharmacy name (English)",
+    "nameHi": "Pharmacy name (Hindi)",
+    "taglineEn": "Tagline (English)",
+    "taglineHi": "Tagline (Hindi)",
+    "aboutEn": "About (English)",
+    "aboutHi": "About (Hindi)",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "addressEn": "Address (English)",
+    "addressHi": "Address (Hindi)",
+    "locality": "Locality",
+    "district": "District",
+    "state": "State",
+    "pincode": "PIN code",
+    "mapLink": "Map link"
+  },
+  "chooseLogo": "Choose logo",
+  "logoHint": "PNG, JPG or WebP, max 5 MB",
+  "logoUploaded": "Logo uploaded",
+  "uploading": "Uploading…",
+  "save": "Save",
+  "saving": "Saving…",
+  "saved": "Saved",
+  "saveFailed": "Couldn't save.",
+  "uploadErrors": {
+    "file_too_large": "File must be 5 MB or smaller.",
+    "invalid_type": "Upload a JPG, PNG or WebP image."
+  }
+},
+"licences": {
+  "addLicence": "Add licence", "editLicence": "Edit licence",
+  "deleteConfirm": "Delete licence {name}?",
+  "empty": { "title": "No licence added", "subtitle": "Add your licence details." },
+  "dateKinds": { "validUntil": "Valid until", "renewalDue": "Renewal due" },
+  "status": { "expired": "Expired", "dueSoon": "Due soon", "valid": "Valid", "noDate": "No date" },
+  "visible": "Visible", "hidden": "Hidden",
+  "saveFailed": "Couldn't save.",
+  "save": "Save",
+"saving": "Saving…",
+"saved": "Licence saved",
+"fields": {
+  "type": "Licence type",
+  "number": "Licence number",
+  "holder": "Holder name",
+  "authority": "Issuing authority",
+  "issueDate": "Issue date",
+  "dateKind": "Date label",
+  "validUntil": "Valid until",
+  "document": "Document",
+  "chooseFile": "Choose file",
+  "fileHint": "PDF, JPG or PNG, max 5 MB",
+  "showOnWebsite": "Show on website",
+  "showDocPublicly": "Show document publicly"
+},
+"uploadErrors": {
+  "file_too_large": "File must be 5 MB or smaller.",
+  "invalid_type": "Upload a PDF, JPG or PNG."
+}
+},
+"pharmacist": {
+  "addPharmacist": "Add pharmacist", "editPharmacist": "Edit pharmacist",
+  "deleteConfirm": "Delete {name}?",
+  "empty": { "title": "No pharmacist added", "subtitle": "Add the registered pharmacist." },
+  "visible": "Visible", "hidden": "Hidden",
+  "saveFailed": "Couldn't save.",
+  "fields": {
+  "fullName": "Full name",
+  "qualification": "Qualification",
+  "regNumber": "Registration number",
+  "council": "Registering council",
+  "validUntil": "Valid until",
+  "dutyHours": "Duty hours",
+  "photo": "Photo",
+  "choosePhoto": "Choose photo",
+  "showOnWebsite": "Show on website",
+  "active": "Active"
+},
+"uploadErrors": {
+  "file_too_large": "File must be 5 MB or smaller.",
+  "invalid_type": "Upload a JPG, PNG or WebP image."
+},
+"saved": "Pharmacist saved"
+},
+"settings": {
+  "profile": "Profile", "password": "Password",
+  "fields": { "email": "Email", "fullName": "Full name", "language": "Language", "newPassword": "New password" },
+  "passwordHint": "At least 10 characters.",
+  "save": "Save", "saved": "Saved", "saveFailed": "Couldn't save.",
+  "changePassword": "Change password", "passwordMin": "Password must be at least 10 characters.",
+  "passwordFailed": "Couldn't change password.", "passwordChanged": "Password changed.",
+  "saving": "Saving…"
+},
+"publicWebsite": {
+  "statusTitle": "Your public website",
+  "live": "Live",
+  "neverPublished": "Never published",
+  "copy": "Copy",
+  "copied": "Copied",
+  "open": "Open",
+  "changesTitle": "Unpublished changes",
+  "upToDate": "Your website is up to date",
+  "sectionsChanged": "sections changed",
+  "publish": "Publish",
+  "publishing": "Publishing…",
+  "published": "Published to your website",
+  "publishFailed": "Couldn't publish. Your live website is unchanged.",
+  "optionsTitle": "Website options",
+  "showAvailability": "Show medicine availability page",
+  "sections": {
+    "profile": "Profile",
+    "licences": "Licences",
+    "pharmacists": "Pharmacist",
+    "medicines": "Medicines"
+  }
+},
+"qr": {
+  "notPublished": "Nothing has been published yet. Publish your website first to enable downloads.",
+  "storeFallback": "Your Pharmacy",
+  "layout": "Poster size",
+  "layoutA6": "A6 card",
+  "layoutA4": "A4 poster",
+  "language": "Language",
+  "url": "Public website link",
+  "copy": "Copy",
+  "copied": "Copied",
+  "download": "Downloads",
+  "downloadPoster": "PDF poster",
+  "print": "Print",
+  "downloaded": "Downloaded",
+  "testScanHint": "Test-scan the QR code with your phone before printing."
+}
+}

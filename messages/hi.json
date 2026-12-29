@@ -1,0 +1,362 @@
+{
+  "common": {
+    "appName": "फ़ार्मेसी एडमिन",
+    "loading": "लोड हो रहा है…",
+    "saving": "सहेजा जा रहा है…",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "delete": "हटाएँ",
+    "edit": "बदलें",
+    "retry": "दोबारा कोशिश करें",
+    "search": "खोजें",
+    "clearFilters": "फ़िल्टर हटाएँ",
+    "language": "भाषा",
+    "english": "English",
+    "hindi": "हिंदी",
+    "signOut": "साइन आउट",
+    "settings": "सेटिंग्स",
+    "viewWebsite": "वेबसाइट देखें"
+  },
+  "nav": {
+    "overview": "अवलोकन",
+    "profile": "फ़ार्मेसी प्रोफ़ाइल",
+    "licences": "लाइसेंस प्रबंधन",
+    "pharmacist": "फ़ार्मासिस्ट",
+    "inventory": "दवा सूची",
+    "stockUpdates": "स्टॉक अपडेट",
+    "publicWebsite": "सार्वजनिक वेबसाइट",
+    "qrCode": "QR कोड",
+    "settings": "सेटिंग्स",
+    "logout": "लॉग आउट",
+    "more": "और"
+  },
+  "auth": {
+    "signInTitle": "अपनी फ़ार्मेसी में साइन इन करें",
+    "signInSubtitle": "स्टॉक, लाइसेंस और अपनी सार्वजनिक वेबसाइट प्रबंधित करें।",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "signIn": "साइन इन करें",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "signingIn": "साइन इन हो रहा है…",
+    "invalidCredentials": "ईमेल या पासवर्ड गलत है।",
+    "forgotTitle": "अपना पासवर्ड रीसेट करें",
+    "forgotSubtitle": "",
+    "sendResetLink": "रीसेट लिंक भेजें",
+    "resetSent": "यदि यह खाता मौजूद है, तो रीसेट लिंक भेज दिया गया है।",
+    "backToSignIn": "साइन इन पर वापस जाएँ",
+    "newPassword": "नया पासवर्ड",
+    "confirmPassword": "पासवर्ड दोबारा डालें",
+    "updatePassword": "पासवर्ड अपडेट करें",
+    "passwordMin": "पासवर्ड कम से कम 10 अक्षरों का होना चाहिए।",
+    "passwordMismatch": "पासवर्ड मेल नहीं खा रहे।",
+    "showPassword": "पासवर्ड दिखाएँ",
+    "hidePassword": "पासवर्ड छिपाएँ",
+    "resetTitle": "नया पासवर्ड सेट करें"
+  },
+  "overview": {
+    "title": "अवलोकन",
+    "subtitle": "आइए आज आपकी फ़ार्मेसी देखें",
+    "totalMedicines": "कुल दवाएँ",
+    "available": "उपलब्ध दवाएँ",
+    "lowStock": "कम स्टॉक",
+    "outOfStock": "स्टॉक खत्म",
+    "licenceStatus": "लाइसेंस स्थिति",
+    "lastStockUpdate": "पिछला स्टॉक अपडेट",
+    "medicineCategories": "दवा श्रेणियाँ",
+    "needsAttention": "ध्यान देने योग्य",
+    "stockHealth": "स्टॉक स्वास्थ्य",
+    "manageLicences": "लाइसेंस प्रबंधित करें",
+    "updateStock": "स्टॉक अपडेट करें"
+  },
+  "publish": {
+    "unpublishedChanges": "{count} बदलाव अभी प्रकाशित नहीं हुए हैं।",
+    "reviewAndPublish": "जाँचें और प्रकाशित करें",
+    "later": "बाद में",
+    "publish": "प्रकाशित करें",
+    "published": "प्रकाशित"
+  },
+  "status": {
+    "inStock": "स्टॉक में",
+    "lowStock": "कम स्टॉक",
+    "outOfStock": "स्टॉक खत्म",
+    "available": "उपलब्ध",
+    "limited": "सीमित स्टॉक",
+    "notAvailable": "उपलब्ध नहीं",
+    "expired": "अवधि समाप्त",
+    "expiringSoon": "जल्द समाप्त",
+    "valid": "वैध",
+    "dueSoon": "तारीख़ नज़दीक",
+    "hidden": "छिपा हुआ",
+    "unpublished": "अप्रकाशित",
+    "published": "प्रकाशित"
+  },
+  "validation": {
+    "required": "यह जानकारी भरना ज़रूरी है",
+    "emailInvalid": "मान्य ईमेल पता डालें",
+    "phoneInvalid": "10 अंकों का फ़ोन नंबर डालें",
+    "pincodeInvalid": "6 अंकों का PIN कोड डालें"
+  },
+  "errors": {
+    "saveFailed": "सहेजा नहीं जा सका। दोबारा कोशिश करें।",
+    "loadFailed": "लोड नहीं हो सका। दोबारा कोशिश करें।",
+    "offline": "इंटरनेट कनेक्शन नहीं है। बदलाव सहेजे नहीं गए।"
+  },
+  "inventory": {
+    "title": "दवा सूची",
+    "searchPlaceholder": "दवा खोजें…",
+    "addMedicine": "दवा जोड़ें",
+    "editMedicine": "दवा बदलें",
+    "loadFailed": "दवाएँ लोड नहीं हो सकीं। दोबारा कोशिश करें।",
+    "saveFailed": "सहेजा नहीं जा सका। दोबारा कोशिश करें।",
+    "retry": "दोबारा कोशिश करें",
+    "chips": {
+      "all": "सभी",
+      "inStock": "स्टॉक में",
+      "lowStock": "कम",
+      "outOfStock": "स्टॉक खत्म"
+    },
+    "columns": {
+      "medicine": "दवा",
+      "category": "श्रेणी",
+      "quantity": "मात्रा",
+      "mrp": "MRP",
+      "expiry": "एक्सपायरी",
+      "status": "स्थिति",
+      "website": "वेबसाइट",
+      "actions": "कार्रवाई"
+    },
+    "status": {
+      "inStock": "स्टॉक में",
+      "lowStock": "कम स्टॉक",
+      "outOfStock": "स्टॉक खत्म"
+    },
+    "fields": {
+      "brandName": "ब्रांड नाम",
+      "genericName": "जेनेरिक नाम",
+      "strength": "ताकत",
+      "form": "रूप",
+      "unit": "इकाई",
+      "manufacturer": "निर्माता",
+      "reorderLevel": "रीऑर्डर स्तर",
+      "mrp": "MRP",
+      "showOnWebsite": "वेबसाइट पर दिखाएँ",
+      "showMrp": "MRP दिखाएँ"
+    },
+    "batches": {
+      "title": "बैच",
+      "add": "बैच जोड़ें",
+      "batchNo": "बैच नंबर",
+      "expiry": "एक्सपायरी",
+      "quantity": "मात्रा"
+    },
+    "empty": {
+      "title": "अभी कोई दवा नहीं जोड़ी गई",
+      "subtitle": "शुरू करने के लिए अपनी पहली दवा जोड़ें।"
+    },
+    "deleteConfirm": "{name} हटाएँ? इसके बैच और स्टॉक हट जाएँगे। इसे वापस नहीं किया जा सकता।"
+  },
+  "stockUpdates": {
+    "tabs": {
+      "update": "स्टॉक अपडेट करें",
+      "bulk": "बल्क अपडेट",
+      "history": "इतिहास"
+    },
+    "bulkEmpty": "बल्क अपडेट सूची में जोड़ने के लिए ऊपर से दवा खोजें।",
+    "searchPlaceholder": "स्टॉक अपडेट के लिए दवा खोजें…",
+    "empty": "स्टॉक अपडेट शुरू करने के लिए ऊपर से दवा खोजें।",
+    "saved": "स्टॉक अपडेट हो गया",
+    "itemsChanged": "{count} आइटम बदले",
+    "saveChanges": "बदलाव सहेजें",
+    "current": "वर्तमान",
+    "modes": { "add": "जोड़ें", "remove": "हटाएँ", "set": "सेट करें" },
+    "reasons": {
+      "purchase": "खरीद",
+      "sale": "बिक्री",
+      "expired": "अवधि समाप्त हटाया",
+      "correction": "सुधार",
+      "other": "अन्य"
+    },
+    "history": {
+      "empty": "अभी कोई स्टॉक बदलाव नहीं।",
+      "columns": {
+        "date": "तारीख",
+        "medicine": "दवा",
+        "old": "पुराना",
+        "new": "नया",
+        "reason": "कारण"
+      }
+    },
+    "noMatch": "आपकी खोज से कोई दवा नहीं मिली।",
+    "uncategorized": "बिना श्रेणी",
+    "notEnough": "इस बैच में पर्याप्त स्टॉक नहीं है।",
+    "saveFailed": "सहेजा नहीं जा सका। दोबारा कोशिश करें।",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "saving": "सहेजा जा रहा है…"
+  },
+  "profile": {
+    "cards": {
+      "logo": "स्टोर लोगो",
+      "identity": "पहचान",
+      "contact": "संपर्क",
+      "address": "पता"
+    },
+    "fields": {
+      "nameEn": "फ़ार्मेसी का नाम (अंग्रेज़ी)",
+      "nameHi": "फ़ार्मेसी का नाम (हिंदी)",
+      "taglineEn": "टैगलाइन (अंग्रेज़ी)",
+      "taglineHi": "टैगलाइन (हिंदी)",
+      "aboutEn": "परिचय (अंग्रेज़ी)",
+      "aboutHi": "परिचय (हिंदी)",
+      "phone": "फ़ोन",
+      "whatsapp": "व्हाट्सएप",
+      "email": "ईमेल",
+      "addressEn": "पता (अंग्रेज़ी)",
+      "addressHi": "पता (हिंदी)",
+      "locality": "मोहल्ला",
+      "district": "ज़िला",
+      "state": "राज्य",
+      "pincode": "PIN कोड",
+      "mapLink": "मैप लिंक"
+    },
+    "chooseLogo": "लोगो चुनें",
+    "logoHint": "PNG, JPG या WebP, अधिकतम 5 MB",
+    "logoUploaded": "लोगो अपलोड हो गया",
+    "uploading": "अपलोड हो रहा है…",
+    "save": "सहेजें",
+    "saving": "सहेजा जा रहा है…",
+    "saved": "सहेज लिया गया",
+    "saveFailed": "सहेजा नहीं जा सका।",
+    "uploadErrors": {
+      "file_too_large": "फ़ाइल 5 MB या कम होनी चाहिए।",
+      "invalid_type": "JPG, PNG या WebP इमेज अपलोड करें।"
+    }
+  },
+  "licences": {
+    "addLicence": "लाइसेंस जोड़ें",
+    "editLicence": "लाइसेंस बदलें",
+    "deleteConfirm": "लाइसेंस {name} हटाएँ?",
+    "empty": {
+      "title": "अभी कोई लाइसेंस नहीं जोड़ा",
+      "subtitle": "अपने लाइसेंस की जानकारी जोड़ें।"
+    },
+    "dateKinds": { "validUntil": "वैधता तिथि", "renewalDue": "नवीनीकरण देय" },
+    "status": {
+      "expired": "अवधि समाप्त",
+      "dueSoon": "तारीख़ नज़दीक",
+      "valid": "वैध",
+      "noDate": "तिथि नहीं"
+    },
+    "visible": "दिख रहा है",
+    "hidden": "छिपा हुआ",
+    "saveFailed": "सहेजा नहीं जा सका।",
+    "save": "सहेजें",
+    "saving": "सहेजा जा रहा है…",
+    "saved": "लाइसेंस सहेजा गया",
+    "fields": {
+      "type": "लाइसेंस प्रकार",
+      "number": "लाइसेंस संख्या",
+      "holder": "धारक का नाम",
+      "authority": "जारीकर्ता प्राधिकरण",
+      "issueDate": "जारी तिथि",
+      "dateKind": "तिथि लेबल",
+      "validUntil": "वैधता तिथि",
+      "document": "दस्तावेज़",
+      "chooseFile": "फ़ाइल चुनें",
+      "fileHint": "PDF, JPG या PNG, अधिकतम 5 MB",
+      "showOnWebsite": "वेबसाइट पर दिखाएँ",
+      "showDocPublicly": "दस्तावेज़ सार्वजनिक दिखाएँ"
+    },
+    "uploadErrors": {
+      "file_too_large": "फ़ाइल 5 MB या कम होनी चाहिए।",
+      "invalid_type": "PDF, JPG या PNG अपलोड करें।"
+    }
+  },
+  "pharmacist": {
+    "addPharmacist": "फ़ार्मासिस्ट जोड़ें",
+    "editPharmacist": "फ़ार्मासिस्ट बदलें",
+    "deleteConfirm": "{name} हटाएँ?",
+    "empty": {
+      "title": "अभी कोई फ़ार्मासिस्ट नहीं जोड़ा",
+      "subtitle": "पंजीकृत फ़ार्मासिस्ट जोड़ें।"
+    },
+    "visible": "दिख रहा है",
+    "hidden": "छिपा हुआ",
+    "saveFailed": "सहेजा नहीं जा सका।",
+    "fields": {
+      "fullName": "पूरा नाम",
+      "qualification": "योग्यता",
+      "regNumber": "पंजीकरण संख्या",
+      "council": "पंजीकरण परिषद",
+      "validUntil": "वैधता तिथि",
+      "dutyHours": "ड्यूटी समय",
+      "photo": "फ़ोटो",
+      "choosePhoto": "फ़ोटो चुनें",
+      "showOnWebsite": "वेबसाइट पर दिखाएँ",
+      "active": "सक्रिय"
+    },
+    "uploadErrors": {
+      "file_too_large": "फ़ाइल 5 MB या कम होनी चाहिए।",
+      "invalid_type": "JPG, PNG या WebP इमेज अपलोड करें।"
+    },
+    "saved": "फ़ार्मासिस्ट सहेजा गया"
+  },
+  "settings": {
+    "profile": "प्रोफ़ाइल",
+    "password": "पासवर्ड",
+    "fields": {
+      "email": "ईमेल",
+      "fullName": "पूरा नाम",
+      "language": "भाषा",
+      "newPassword": "नया पासवर्ड"
+    },
+    "passwordHint": "कम से कम 10 अक्षर।",
+    "save": "सहेजें",
+    "saved": "सहेज लिया गया",
+    "saveFailed": "सहेजा नहीं जा सका।",
+    "changePassword": "पासवर्ड बदलें",
+    "passwordMin": "पासवर्ड कम से कम 10 अक्षरों का होना चाहिए।",
+    "passwordFailed": "पासवर्ड नहीं बदला जा सका।",
+    "passwordChanged": "पासवर्ड बदल गया।",
+    "saving": "सहेजा जा रहा है…"
+  },
+  "publicWebsite": {
+    "statusTitle": "आपकी सार्वजनिक वेबसाइट",
+    "live": "लाइव",
+    "neverPublished": "अभी तक प्रकाशित नहीं",
+    "copy": "कॉपी",
+    "copied": "कॉपी हो गया",
+    "open": "खोलें",
+    "changesTitle": "अप्रकाशित बदलाव",
+    "upToDate": "आपकी वेबसाइट अप टू डेट है",
+    "sectionsChanged": "सेक्शन बदले",
+    "publish": "प्रकाशित करें",
+    "publishing": "प्रकाशित हो रहा है…",
+    "published": "वेबसाइट पर प्रकाशित हो गया",
+    "publishFailed": "प्रकाशित नहीं हो सका। आपकी लाइव वेबसाइट अपरिवर्तित है।",
+    "optionsTitle": "वेबसाइट विकल्प",
+    "showAvailability": "दवा उपलब्धता पेज दिखाएँ",
+    "sections": {
+      "profile": "प्रोफ़ाइल",
+      "licences": "लाइसेंस",
+      "pharmacists": "फ़ार्मासिस्ट",
+      "medicines": "दवाएँ"
+    }
+  },
+  "qr": {
+    "notPublished": "अभी तक कुछ भी प्रकाशित नहीं हुआ। डाउनलोड सक्षम करने के लिए पहले अपनी वेबसाइट प्रकाशित करें।",
+    "storeFallback": "आपकी फ़ार्मेसी",
+    "layout": "पोस्टर आकार",
+    "layoutA6": "A6 कार्ड",
+    "layoutA4": "A4 पोस्टर",
+    "language": "भाषा",
+    "url": "सार्वजनिक वेबसाइट लिंक",
+    "copy": "कॉपी",
+    "copied": "कॉपी हो गया",
+    "download": "डाउनलोड",
+    "downloadPoster": "PDF पोस्टर",
+    "print": "प्रिंट",
+    "downloaded": "डाउनलोड हो गया",
+    "testScanHint": "प्रिंट करने से पहले अपने फ़ोन से QR कोड को स्कैन करके जाँच लें।"
+  }
+}

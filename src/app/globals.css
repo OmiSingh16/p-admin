@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand */
+  --color-green-950: #023234;
+  --color-green-900: #0D2B23;
+  --color-green-800: #124441;
+  --color-green-700: #1B5A4C;
+  --color-lime-300: ##a3e635;
+  --color-lime-400: #CBE55A;
+  --color-lime-100: #F1F9CF;
+  --color-emerald-600: #0F8A5F;
+
+  /* Neutrals */
+  --color-canvas: #F7F7F5;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #E8ECEB;
+  --color-border: #E3E7E5;
+  --color-border-input: #7E8C87;
+  --color-text-primary: #10231F;
+  --color-text-secondary: #4B5C57;
+  --color-text-muted: #62716C;
+  --color-text-on-dark: #FFFFFF;
+  --color-text-on-dark-muted: #B9CBC5;
+
+  /* Semantic */
+  --color-success: #0B6B45;
+  --color-success-bg: #E3F6EC;
+  --color-warning: #8A5300;
+  --color-warning-bg: #FFF3CC;
+  --color-error: #B42318;
+  --color-error-bg: #FDE7E5;
+  --color-info: #175C8C;
+  --color-info-bg: #E5F1F9;
+  --color-neutral: #4B5C57;
+  --color-neutral-bg: #EEF1F0;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  /* Font */
+  --font-sans: var(--font-poppins), var(--font-devanagari), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-text-primary);
+  }
+    /* Scrollbar hide karo (Chrome, Safari, Edge) */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE/Edge */
+    scrollbar-width: none;     /* Firefox */
+  }
+
+  /* Main scroll area pe vertical scrollbar halka dikhe */
+  main::-webkit-scrollbar {
+    width: 6px;
+  }
+  main::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  main::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 3px;
+  }
+  main::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-input);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
